@@ -5,6 +5,9 @@
 * LeavedCollision
 
 ## Commands (Engine will react to these events)
+* ChangeWidgetCaption
+* ChangeScene
+* ChangeAnimation
 * ShowDebugView
 * ShowDebugPhysics
 * ChangePolygonMode
