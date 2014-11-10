@@ -1,6 +1,8 @@
 ## Notifications (Engine will throw these events)
 * EntityCreated
+* EntityDestroyed
 * ComponentAdded
+* ComponentRemoved
 * EnteredCollision
 * LeavedCollision
 
