@@ -1,9 +1,35 @@
+# Misc
 * Log strings on Android
 * Config global (and remove engine.getWindow)
 
+# Systems
+
 ## Event system
+* flexible event arguments 
 * More/all gui events
 * More events for edit component
 
 ## Entity component system
 * entity hierarchy
+* enable/disable entity and component
+* check component dependencies 
+
+## Physics system
+* Convex mesh collision shape
+* soft bodies
+* LocalInertia field in DotScene and script api
+* Load values from config (gravity)
+
+## Gui system
+* Gui depends on viewport/camera. At the moment just one camera possible
+
+# Engine
+
+* processes/threads and scheduler
+* graphic plugins: SkyX, Hydrax, ...
+* Smartbody animations
+* OpenAL/Sound
+* Gui for creating and managing projects
+* New clean scene format (and editor!)
+* In-Game console
+* RakNet
