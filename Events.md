@@ -1,3 +1,13 @@
+# EventCategories
+
+* SystemEvent
+* SceneEvent
+* EntityEvent
+* ComponentEvent
+* ...
+
+# EventTypes
+
 ## Notifications (Engine will throw these events)
 * EntityCreated
 * EntityDestroyed
