@@ -5,6 +5,9 @@
 * ComponentRemoved
 * EnteredCollision
 * LeavedCollision
+* PositionChanged
+* RotationChanged
+* ScaleChanged
 
 ## Commands (Engine will react to these events)
 * AddForce
