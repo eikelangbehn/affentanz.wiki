@@ -5,6 +5,7 @@
 * LeavedCollision
 
 ## Commands (Engine will react to these events)
+* AddForce
 * ChangeWidgetCaption
 * ChangeScene
 * ChangeAnimation
