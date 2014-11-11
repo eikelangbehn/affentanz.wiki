@@ -27,10 +27,18 @@
 # Engine
 
 * processes/threads and scheduler
+* Gui for creating and managing projects
+* New clean scene format (and editor!)
+
+## Libraries
 * graphic plugins: SkyX, Hydrax, ...
 * Smartbody animations
 * OpenAL/Sound
-* Gui for creating and managing projects
-* New clean scene format (and editor!)
-* In-Game console
 * RakNet
+
+## Debug-Tools
+
+* In-Game console
+* Frame-lock (Pause-Modus)
+* Profiling
+* Free-Fly-Camera/Camera-Switching
