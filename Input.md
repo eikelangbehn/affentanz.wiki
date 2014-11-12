@@ -19,36 +19,36 @@
 ## Keys
 
 * KC_UNASSIGNED
-*   keys["KC_ESCAPE
-*   keys["KC_1
-*   keys["KC_2
-*   keys["KC_3
-*   keys["KC_4
-*   keys["KC_5
-*   keys["KC_6
-*   keys["KC_7
-*   keys["KC_8
-*   keys["KC_9
-*   keys["KC_0
-*   keys["KC_MINUS
-*   keys["KC_EQUALS
-*   keys["KC_BACK
-*   keys["KC_TAB
-*   keys["KC_Q
-*   keys["KC_W
-*   keys["KC_E
-*   keys["KC_R
-*   keys["KC_T
-*   keys["KC_Y
-*   keys["KC_U
-*   keys["KC_I
-*   keys["KC_O
-*   keys["KC_P
-*   keys["KC_LBRACKET
-*   keys["KC_RBRACKET"]= OIS::KC_RBRACKET;
-*   keys["KC_RETURN"]= OIS::KC_RETURN;
-*   keys["KC_LCONTROL"]= OIS::KC_LCONTROL;
-*   keys["KC_A"]= OIS::KC_A;
+*   KC_ESCAPE
+*  KC_1
+*  KC_2
+*  KC_3
+*  KC_4
+*   KC_5
+*  KC_6
+*  KC_7
+*  KC_8
+*  KC_9
+*  KC_0
+* KC_MINUS
+*  KC_EQUALS
+*  KC_BACK
+*  KC_TAB
+*  KC_Q
+*  KC_W
+* KC_E
+* KC_R
+* KC_T
+* KC_Y
+*  KC_U
+*  KC_I
+* KC_O
+* KC_P
+*  KC_LBRACKET
+*  KC_RBRACKET
+*  KC_RETURN
+*   KC_LCONTROL
+*  KC_A
 *   keys["KC_S"]= OIS::KC_S;
 *   keys["KC_D"]= OIS::KC_D;
 *   keys["KC_F"]= OIS::KC_F;
