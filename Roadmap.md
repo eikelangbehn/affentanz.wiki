@@ -1,7 +1,6 @@
 # Misc
 * Log strings on Android
 * Load resourcegroups per scene
-* Config global (and remove engine.getWindow)
 
 # Systems
 
