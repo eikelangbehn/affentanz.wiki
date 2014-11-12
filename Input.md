@@ -1,3 +1,23 @@
+# Input
+
+* General pattern: Action Key/Button EventName
+* Example: mouseReleased LEFT RequestBox
+
+## Actions
+
+* keyPressed
+* keyReleased
+* mousePressed
+* mouseReleased
+
+## Mouse Buttons
+
+* mouseButtons["LEFT"] = OIS::MB_Left;
+* mouseButtons["RIGHT"] = OIS::MB_Right;
+* mouseButtons["MIDDLE"] = OIS::MB_Middle;
+
+## Keys
+
 *   keys["KC_UNASSIGNED"]= OIS::KC_UNASSIGNED;
 *   keys["KC_ESCAPE"]= OIS::KC_ESCAPE;
 *   keys["KC_1"]= OIS::KC_1;
