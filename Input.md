@@ -12,39 +12,39 @@
 
 ## Mouse Buttons
 
-* mouseButtons["LEFT"] = OIS::MB_Left;
-* mouseButtons["RIGHT"] = OIS::MB_Right;
-* mouseButtons["MIDDLE"] = OIS::MB_Middle;
+* LEFT
+* RIGHT
+* MIDDLE
 
 ## Keys
 
-*   keys["KC_UNASSIGNED"]= OIS::KC_UNASSIGNED;
-*   keys["KC_ESCAPE"]= OIS::KC_ESCAPE;
-*   keys["KC_1"]= OIS::KC_1;
-*   keys["KC_2"]= OIS::KC_2;
-*   keys["KC_3"]= OIS::KC_3;
-*   keys["KC_4"]= OIS::KC_4;
-*   keys["KC_5"]= OIS::KC_5;
-*   keys["KC_6"]= OIS::KC_6;
-*   keys["KC_7"]= OIS::KC_7;
-*   keys["KC_8"]= OIS::KC_8;
-*   keys["KC_9"]= OIS::KC_9;
-*   keys["KC_0"]= OIS::KC_0;
-*   keys["KC_MINUS"]= OIS::KC_MINUS;
-*   keys["KC_EQUALS"]= OIS::KC_EQUALS;
-*   keys["KC_BACK"]= OIS::KC_BACK;
-*   keys["KC_TAB"]= OIS::KC_TAB;
-*   keys["KC_Q"]= OIS::KC_Q;
-*   keys["KC_W"]= OIS::KC_W;
-*   keys["KC_E"]= OIS::KC_E;
-*   keys["KC_R"]= OIS::KC_R;
-*   keys["KC_T"]= OIS::KC_T;
-*   keys["KC_Y"]= OIS::KC_Y;
-*   keys["KC_U"]= OIS::KC_U;
-*   keys["KC_I"]= OIS::KC_I;
-*   keys["KC_O"]= OIS::KC_O;
-*   keys["KC_P"]= OIS::KC_P;
-*   keys["KC_LBRACKET"]= OIS::KC_LBRACKET;
+* KC_UNASSIGNED
+*   keys["KC_ESCAPE
+*   keys["KC_1
+*   keys["KC_2
+*   keys["KC_3
+*   keys["KC_4
+*   keys["KC_5
+*   keys["KC_6
+*   keys["KC_7
+*   keys["KC_8
+*   keys["KC_9
+*   keys["KC_0
+*   keys["KC_MINUS
+*   keys["KC_EQUALS
+*   keys["KC_BACK
+*   keys["KC_TAB
+*   keys["KC_Q
+*   keys["KC_W
+*   keys["KC_E
+*   keys["KC_R
+*   keys["KC_T
+*   keys["KC_Y
+*   keys["KC_U
+*   keys["KC_I
+*   keys["KC_O
+*   keys["KC_P
+*   keys["KC_LBRACKET
 *   keys["KC_RBRACKET"]= OIS::KC_RBRACKET;
 *   keys["KC_RETURN"]= OIS::KC_RETURN;
 *   keys["KC_LCONTROL"]= OIS::KC_LCONTROL;
