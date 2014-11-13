@@ -2,6 +2,8 @@
 * Log strings on Android
 
 # Systems
+* Specify in scene which systems should be started
+* Use events to flexible start and stop systems during runtime
 
 ## Event system
 * flexible event arguments 
