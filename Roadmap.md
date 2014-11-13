@@ -28,6 +28,9 @@
 * Gui for creating and managing projects
 * New clean scene format (and editor!)
 
+## Build system
+* Integrate android and ios in the main CMakeLists.txt
+
 ## Libraries
 * graphic plugins: SkyX, Hydrax, ...
 * Smartbody animations
