@@ -1,6 +1,5 @@
 # Misc
 * Log strings on Android
-* Load resourcegroups per scene
 
 # Systems
 
