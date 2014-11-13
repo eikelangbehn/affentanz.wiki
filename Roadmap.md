@@ -24,6 +24,9 @@
 ## Gui system
 * Gui depends on viewport/camera. At the moment just one camera possible
 
+## Input system
+* Mouse moved event
+
 # Engine
 
 * processes/threads and scheduler
