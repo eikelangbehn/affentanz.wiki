@@ -2,6 +2,7 @@
 
 * General pattern: Action Key/Button EventName
 * Example: mouseReleased LEFT RequestBox
+* (for touch input the key/button isn't important but there hase to be some string)
 
 ## Actions
 
@@ -9,6 +10,9 @@
 * keyReleased
 * mousePressed
 * mouseReleased
+* touchPressed
+* touchReleased
+* touchMoved
 
 ## Mouse Buttons
 
