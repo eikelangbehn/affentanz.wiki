@@ -10,6 +10,7 @@
 * CollisionEvent
 * ForceEvent
 * FloatEvent
+* ColorEvent
 
 # EventTypes
 
