@@ -18,6 +18,8 @@
 * PositionChanged
 * RotationChanged
 * ScaleChanged
+* FadedIn
+* FadedOut
 
 ## Commands (Engine will react to these events)
 * AddForce
@@ -28,4 +30,8 @@
 * ShowDebugPhysics
 * ChangePolygonMode
 * TakeScreenshot
+* FadeIn
+* FadeOut
+* ShowOverlay
+* HideOverlay
 * QuitApplication
