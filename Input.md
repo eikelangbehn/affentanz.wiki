@@ -10,6 +10,7 @@
 * keyReleased
 * mousePressed
 * mouseReleased
+* mouseMoved
 * touchPressed
 * touchReleased
 * touchMoved
