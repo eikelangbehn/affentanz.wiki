@@ -30,6 +30,8 @@
 ## Commands (Engine will react to these events)
 * AddForce
 * ChangeWidgetCaption
+* ShowWidget
+* HideWidget
 * ChangeScene
 * ChangeAnimation
 * ShowDebugView
