@@ -1,6 +1,9 @@
 # Misc
 * Log strings on Android
 
+# Scenes
+* Mechanism to send data with a scene change to the next scene
+
 # Systems
 * Specify in scene which systems should be started
 * Use events to flexible start and stop systems during runtime
