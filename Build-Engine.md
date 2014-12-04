@@ -29,7 +29,7 @@ Then to create an application:
 * Install the Android NDK: https://developer.android.com/tools/sdk/ndk/index.html#Installing
 
 * Write the subdirectories "tools" and "platform-tools" of the android sdk folder and the android-ndk folder to the path variable: 
-** PATH=$PATH:/path/to/android-sdk/sdk/tools
+    * PATH=$PATH:/path/to/android-sdk/sdk/tools
 ** PATH=$PATH:/path/to/android-sdk/sdk/platform-tools
 ** PATH=$PATH:/path/to/android-ndk
 ** export PATH
@@ -38,8 +38,7 @@ Then to create an application:
 * export ANDROID_NDK=~/my-android-ndk
 
 * Set up a virtual device: https://developer.android.com/tools/devices/index.html
-OR
-* Set up a hardware device: https://developer.android.com/tools/device.html
+* OR set up a hardware device: https://developer.android.com/tools/device.html
 
 == Install Dependencies ==
 
