@@ -42,4 +42,5 @@
 * FadeOut
 * ShowOverlay
 * HideOverlay
+* TranslateInDirection
 * QuitApplication
