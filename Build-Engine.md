@@ -18,30 +18,28 @@ Then to create an application:
 
 ### Android
 
-== Preparations ==
+**Preparations**
 
-Install ant and java: sudo apt-get install openjdk-7-jdk ant 
+* Install ant and java
+* Download the Android SDK (for example the Eclipse ADT Plugin) from https://developer.android.com/sdk/index.html
+* Install the SDK: https://developer.android.com/sdk/installing/index.html
+* Adding packages in the SDK Manager: https://developer.android.com/sdk/installing/adding-packages.html
+* Download and install API 10 (Android 2.3.3) in the SDK Manager
+* Download the Android NDK: https://developer.android.com/tools/sdk/ndk/index.html
+* Install the Android NDK: https://developer.android.com/tools/sdk/ndk/index.html#Installing
 
-Download the Android SDK (for example the Eclipse ADT Plugin) from https://developer.android.com/sdk/index.html
-Install the SDK: https://developer.android.com/sdk/installing/index.html
-Adding packages in the SDK Manager: https://developer.android.com/sdk/installing/adding-packages.html
-Download and install API 10 (Android 2.3.3) in the SDK Manager
+* Write the subdirectories "tools" and "platform-tools" of the android sdk folder and the android-ndk folder to the path variable: 
+** PATH=$PATH:/path/to/android-sdk/sdk/tools
+** PATH=$PATH:/path/to/android-sdk/sdk/platform-tools
+** PATH=$PATH:/path/to/android-ndk
+** export PATH
+** (For permanent change edit the /etc/environment file)
 
-Download the Android NDK: https://developer.android.com/tools/sdk/ndk/index.html
-Install the Android NDK: https://developer.android.com/tools/sdk/ndk/index.html#Installing
+* export ANDROID_NDK=~/my-android-ndk
 
-Write the subdirectories "tools" and "platform-tools" of the android sdk folder and the android-ndk folder to the path variable: 
-PATH=$PATH:/path/to/android-sdk/sdk/tools
-PATH=$PATH:/path/to/android-sdk/sdk/platform-tools
-PATH=$PATH:/path/to/android-ndk
-export PATH
-For permanent change edit the /etc/environment file
-
-export ANDROID_NDK=~/my-android-ndk
-
-Setting up a virtual device: https://developer.android.com/tools/devices/index.html
+* Set up a virtual device: https://developer.android.com/tools/devices/index.html
 OR
-Setting up a hardware device: https://developer.android.com/tools/device.html
+* Set up a hardware device: https://developer.android.com/tools/device.html
 
 == Install Dependencies ==
 
