@@ -90,3 +90,39 @@ ndk-build
 ant debug install
 
 ### iOS
+
+* Copy iOSDependencies folder (with include files and libs of mygui, bullet, lua) into engine folder
+* Compile Ogre for iOS
+    * Put iOSDependencies in source
+    * make build dir
+    * run cmake .. -D OGRE_BUILD_PLATFORM_APPLE_IOS=1 -G Xcode
+    * open Xcode Project and set optimization level to "fastest, smallest"
+    * build samplebrowser or other targets
+    * install pkg-config and have the FindPkgCofnig.cmake in CMAKE_MODULE_PATH
+* Have ogre/source and ogre/build folders at the same level like engine
+
+* Create build directory
+* Run: cmake ../engine/ios -DCMAKE_TOOLCHAIN_FILE=../engine/ios/iOS.cmake -DOGRE_BUILD_PLATFORM_IOS=TRUE -GXcode (three times)
+* Open generated XCode Project
+* Mark main.cpp and iOSInputSystem.cpp in XCode as Objective-C++ Source
+* For target "engine" set:
+
+Build Phases:
+
+* Add "Link Binary with Libraries"
+* Then add "OpenGLES.framework" and libstdc++.dylib, libstdc++.6.dylib, libstdc++.6.0.9.dylib
+* Add all asset folders and files to "Copy Bundle Resources"
+
+Build Settings:
+
+* Base SDK: iOS 7.1
+* Build Active Architecture Only: Yes
+* Architectures: Standard architectures (armv7, arm64)
+* COMPRESS_PNG_FILES: No
+* Valid provisioning profile and signing certificate
+
+In Info.plist: 
+
+* The Executable file (CFBundleExecutable) must be ${EXECUTABLE_NAME}
+* Set Bundle name like you want
+* Set bundle Identifier to a valid value
