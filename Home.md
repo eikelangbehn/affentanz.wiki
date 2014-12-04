@@ -2,6 +2,8 @@
 
 * [Build Guide](https://github.com/eikelangbehn/affentanz/wiki/Build-Engine)
 
+***
+
 ### Using the engine
 
 * [Lua API](https://github.com/eikelangbehn/affentanz/wiki/API)
