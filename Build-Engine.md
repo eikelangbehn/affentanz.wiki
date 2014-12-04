@@ -5,7 +5,7 @@
 * Create a build directory and go there
 * Run: cmake path/to/source OPTIONS
 
-## Create application
+Then to create an application:
 
 * Create an application directory
 * Create an "assets" directory there and put all assets in (scripts, gui, meshes)
