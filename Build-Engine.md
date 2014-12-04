@@ -30,83 +30,63 @@ Then to create an application:
 
 * Write the subdirectories "tools" and "platform-tools" of the android sdk folder and the android-ndk folder to the path variable: 
     * PATH=$PATH:/path/to/android-sdk/sdk/tools
-** PATH=$PATH:/path/to/android-sdk/sdk/platform-tools
-** PATH=$PATH:/path/to/android-ndk
-** export PATH
-** (For permanent change edit the /etc/environment file)
-
+    * PATH=$PATH:/path/to/android-sdk/sdk/platform-tools
+    * PATH=$PATH:/path/to/android-ndk
+    * export PATH
+    * (For permanent change edit the /etc/environment file)
 * export ANDROID_NDK=~/my-android-ndk
-
 * Set up a virtual device: https://developer.android.com/tools/devices/index.html
 * OR set up a hardware device: https://developer.android.com/tools/device.html
 
-== Install Dependencies ==
+**Install/Compile Dependencies**
 
-1. Install Ogre for Android
-Download the Ogre Android SDK from: http://www.ogre3d.org/download/sdk
-Move the OgreAndroidSDK folder to Dependencies/OgreAndroidSDK parallel to the "engine" folder
-
-OR
-
-Download the Ogre Android Dependencies and move them to the ogre source dir: http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download
-Create build directory: mkdir ogre-android
-Move into build directory: cd ogre-android
-Run cmake: cmake -DCMAKE_TOOLCHAIN_FILE="../ogre/CMake/toolchain/android.toolchain.cmake" -DOGRE_DEPENDENCIES_DIR="../ogre/AndroidDependencies" -DANDROID_NATIVE_API_LEVEL=9 ../ogre
-Run make: make -j4
-(Don't worry if the build stops at some point. Type "make" again until the process is at 100%. Some of the ogre features aren't ported to android yet. In the lib subdirectory of the build directory should now be some static libraries (.a).)
-
-2. Compile Bullet for Android
-Get sourcecode (2.82-r2704): https://code.google.com/p/bullet/downloads/list
-Unpack it and create build directory:  mkdir android-build
-Move into build directory: cd android-build
-Run cmake: cmake ../path/to/bullet -DCMAKE_TOOLCHAIN_FILE=path/to/the/android.toolchain.cmake (is in engine/android)
-Run make: make -j4
-sudo make install
-
-3. Compile CEGUI for Android
-See this readme file: https://github.com/ironsteel/cegui/tree/android-port
-
-export CPLUS_INCLUDE_PATH=/usr/include
-Get sourcecode (v 0.8.4) from http://cegui.org.uk/download
-Unpack it and create build directory: mkdir android-build
-Move into build directory: cd android-build
-Run cmake: cmake path/to/cegui/code -DCEGUI_BUILD_XMLPARSER_LIBXML2=TRUE -DLIBXML2_INCLUDE_DIR=/usr/include/libxml2/libxml -DCMAKE_TOOLCHAIN_FILE=path/to/the/android.toolchain.cmake (is in engine/android)
-Compile: make -j4
-sudo make install
-
-4. Compile MyGUI for Android
-Get sourcecode(v 3.2.1) from https://github.com/MyGUI/mygui.git
-Create build directory: mkdir android-build
-Move into build directory: cd android-build
-Run cmake: cmake path/to/mygui/code -DCMAKE_TOOLCHAIN_FILE=path/to/the/android.toolchain.cmake -DMYGUI_RENDERSYSTEM=3 -DMYGUI_STATIC=TRUE -DOGRE_LIB_DIR=path/to/ogre-android-build/lib -DOGRE_LIBRARIES=path/to/ogre-android-build/lib -DOGRE_BUILD=path/to/ogre-android-build/lib -DOGRE_INCLUDE_DIR=path/to/ogre/OgreMain/include -DOGRE_SOURCE_DIR=path/to/ogre/OgreMain/src -DMYGUI_BUILD_DEMOS=FALSE -DMYGUI_BUILD_PLUGINS=FALSE -DMYGUI_BUILD_TOOLS=FALSE
-Compile: make -j4
-
-The toolchain file is in engine/android.
-
-I had to copy the files for OIS and FREETYPE from the ogre/AndroidDependencies folder to mygui/android-build/Dependencies.
-
-And I had to add two directories to the mygui include_directories:
-/path/to/ogre/OgreMain/include
-/path/to/ogre-android-build/include
-
-Change OgreDataManager.cpp like explained here: http://www.ogre3d.org/addonforums/viewtopic.php?f=17&t=30221
-And do this shader stuff explained here in the last post: http://www.ogre3d.org/addonforums/viewtopic.php?f=17&t=29605
-
-Now there should be two static library files in mygui/android-build/lib
-
-== Compile and deploy engine ==
-
-Because there is a bug in the ogre build system, you have to change something in the FindOGRE.cmake file (located in /usr/local/lib/OGRE/cmake/FindOGRE.cmake): Comment out the if clause around lines 222-231 (if (NOT OGRE_SOURCE)). Otherwise cmake won't find the right ogre libraries. See this topic: http://www.ogre3d.org/forums/viewtopic.php?f=4&t=80097
-
-Then create a new directory for the build and run cmake:
-It could be necessary that you run the cmake command multiple times until cmake has found everything.
+* Install Ogre for Android
+    * Download the Ogre Android SDK from: http://www.ogre3d.org/download/sdk
+    * Move the OgreAndroidSDK folder to Dependencies/OgreAndroidSDK parallel to the "engine" folder
 
 OR
 
-Go to the android directory in the main engine dir and type:
+    * Download the Ogre Android Dependencies and move them to the ogre source dir: http://sourceforge.net/projects/ogre/files/ogre-dependencies-android/1.9/AndroidDependencies_27_08_2013.zip/download
+    * Create build directory: mkdir ogre-android
+    * Move into build directory: cd ogre-android
+    * Run cmake: cmake -DCMAKE_TOOLCHAIN_FILE="../ogre/CMake/toolchain/android.toolchain.cmake" -DOGRE_DEPENDENCIES_DIR="../ogre/AndroidDependencies" -DANDROID_NATIVE_API_LEVEL=9 ../ogre
+    * Run make: make -j4
+    * (Don't worry if the build stops at some point. Type "make" again until the process is at 100%. Some of the ogre features aren't ported to android yet. In the lib subdirectory of the build directory should now be some static libraries (.a).)
+
+* Compile Bullet for Android
+    * Get sourcecode (2.82-r2704): https://code.google.com/p/bullet/downloads/list
+    * Unpack it and create build directory:  mkdir android-build
+    * Move into build directory: cd android-build
+    * Run cmake: cmake ../path/to/bullet -DCMAKE_TOOLCHAIN_FILE=path/to/the/android.toolchain.cmake (is in engine/android)
+    * Run make: make -j4
+    * sudo make install
+
+* Compile MyGUI for Android
+    * Get sourcecode(v 3.2.1) from https://github.com/MyGUI/mygui.git
+    * Create build directory: mkdir android-build
+    * Move into build directory: cd android-build
+    * Run cmake: cmake path/to/mygui/code -DCMAKE_TOOLCHAIN_FILE=path/to/the/android.toolchain.cmake -DMYGUI_RENDERSYSTEM=3 -DMYGUI_STATIC=TRUE -DOGRE_LIB_DIR=path/to/ogre-android-build/lib -DOGRE_LIBRARIES=path/to/ogre-android-build/lib -DOGRE_BUILD=path/to/ogre-android-build/lib -DOGRE_INCLUDE_DIR=path/to/ogre/OgreMain/include -DOGRE_SOURCE_DIR=path/to/ogre/OgreMain/src -DMYGUI_BUILD_DEMOS=FALSE -DMYGUI_BUILD_PLUGINS=FALSE -DMYGUI_BUILD_TOOLS=FALSE
+    * Compile: make -j4
+    * (The toolchain file is in engine/android)
+
+    * I had to copy the files for OIS and FREETYPE from the ogre/AndroidDependencies folder to mygui/android-build/Dependencies.
+
+    * And I had to add two directories to the mygui include_directories:
+        * /path/to/ogre/OgreMain/include
+        * /path/to/ogre-android-build/include
+
+    * Change OgreDataManager.cpp like explained here: http://www.ogre3d.org/addonforums/viewtopic.php?f=17&t=30221
+    * And do this shader stuff explained here in the last post: http://www.ogre3d.org/addonforums/viewtopic.php?f=17&t=29605
+    * Now there should be two static library files in mygui/android-build/lib
+
+**Compile and deploy engine**
+
+* Because there is a bug in the ogre build system, you have to change something in the FindOGRE.cmake file (located in /usr/local/lib/OGRE/cmake/FindOGRE.cmake): Comment out the if clause around lines 222-231 (if (NOT OGRE_SOURCE)). Otherwise cmake won't find the right ogre libraries. See this topic: http://www.ogre3d.org/forums/viewtopic.php?f=4&t=80097
+
+* Go to the android directory in the main engine dir and type:
 ndk-build
 
-Then you will find a 'libs' folder that you copy into the sample android project. Edit the AndroidManifest.xml and put your assets in the assets folder. Then run this to deploy the app on your device:
+* Then you will find a 'libs' folder that you copy into the sample android project. Edit the AndroidManifest.xml and put your assets in the assets folder. Then run this to deploy the app on your device:
 ant debug install
 
 ### iOS
