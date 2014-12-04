@@ -15,3 +15,5 @@ These are the functions that are provided for Lua scripting:
 * getRotation
 * setScale
 * getScale
+* getWidth
+* getHeight
