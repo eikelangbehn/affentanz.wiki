@@ -1,5 +1,6 @@
 # Misc
 * Log strings on Android
+* Fix seg fault on Android at scene change
 
 # Scenes
 * Mechanism to send data with a scene change to the next scene
@@ -35,6 +36,7 @@
 
 ## Build system
 * Integrate android and ios in the main CMakeLists.txt
+* Build and distribute binaries for all platforms
 
 ## Libraries
 * graphic plugins: SkyX, Hydrax, ...
@@ -48,3 +50,8 @@
 * Frame-lock (Pause-Modus)
 * Profiling
 * Free-Fly-Camera/Camera-Switching
+
+# Examples
+
+* Release example application for engine
+* Add First- and Third Person Controller with Collider
